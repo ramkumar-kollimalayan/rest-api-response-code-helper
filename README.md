@@ -1,10 +1,11 @@
 # REST API Response Code Helper
-
-![Angular](https://img.shields.io/badge/Angular-17-red)
-![License](https://img.shields.io/badge/License-MIT-green)
+![Angular](https://img.shields.io/badge/Angular-17-DD0031?logo=angular&logoColor=white)
+![License](https://img.shields.io/github/license/ramkumar-kollimalayan/rest-api-response-code-helper)
 ![Status](https://img.shields.io/badge/Status-Active-success)
-![GitHub Pages](https://img.shields.io/badge/Live-Demo-green)
+![Repo Views](https://komarev.com/ghpvc/?username=ramkumar-kollimalayan&repo=rest-api-response-code-helper)
 ![GitHub stars](https://img.shields.io/github/stars/ramkumar-kollimalayan/rest-api-response-code-helper?style=social)
+![GitHub forks](https://img.shields.io/github/forks/ramkumar-kollimalayan/rest-api-response-code-helper)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?logo=githubpages)](https://ramkumar-kollimalayan.github.io/rest-api-response-code-helper/)
 
 An interactive, Swagger-inspired UI that explains REST API response codes with clear explanations, usage guidance, and real-world examples.
 
